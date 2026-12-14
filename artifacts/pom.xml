@@ -379,6 +379,13 @@
                 <version>3.1.0-SNAPSHOT</version>
             </dependency>
 
+            <!-- RFC8791 -->
+            <dependency>
+                <groupId>org.opendaylight.ietf.model</groupId>
+                <artifactId>rfc8791</artifactId>
+                <version>3.1.0-SNAPSHOT</version>
+            </dependency>
+
             <!-- RFC8795 -->
             <dependency>
                 <groupId>org.opendaylight.ietf.model</groupId>
@@ -864,6 +871,13 @@
             <dependency>
                 <groupId>org.opendaylight.ietf</groupId>
                 <artifactId>odl-ietf-model-rfc8776</artifactId>
+                <version>3.1.0-SNAPSHOT</version>
+                <classifier>features</classifier>
+                <type>xml</type>
+            </dependency>
+            <dependency>
+                <groupId>org.opendaylight.ietf</groupId>
+                <artifactId>odl-ietf-model-rfc8791</artifactId>
                 <version>3.1.0-SNAPSHOT</version>
                 <classifier>features</classifier>
                 <type>xml</type>
