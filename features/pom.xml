@@ -71,6 +71,7 @@
         <module>odl-ietf-model-rfc8650</module>
         <module>odl-ietf-model-rfc8675</module>
         <module>odl-ietf-model-rfc8776</module>
+        <module>odl-ietf-model-rfc8791</module>
         <module>odl-ietf-model-rfc8795</module>
         <module>odl-ietf-model-rfc8795-non-nmda</module>
         <module>odl-ietf-model-rfc8808</module>
