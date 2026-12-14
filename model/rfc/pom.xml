@@ -143,6 +143,9 @@
         <module>rfc8776-ietf-te-types</module>
         <module>rfc8776-ietf-te-packet-types</module>
 
+        <!-- RFC8791 YANG Data Structure Extensions -->
+        <module>rfc8791</module>
+
         <!-- RFC8795 YANG Data Model for Traffic Engineering (TE) Topologies -->
         <module>rfc8795-ietf-te-topology</module>
         <module>rfc8795-ietf-te-topology-state</module>
