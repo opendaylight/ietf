@@ -200,5 +200,8 @@
 
         <!-- RFC9648 YANG Data Model for TCP -->
         <module>rfc9648</module>
+
+        <!-- RFC10035 YANG Library: Addition of the augmented-by List -->
+        <module>rfc10035</module>
     </modules>
 </project>

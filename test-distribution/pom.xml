@@ -421,6 +421,12 @@
         </dependency>
         <dependency>
             <groupId>org.opendaylight.ietf</groupId>
+            <artifactId>odl-ietf-model-rfc10035</artifactId>
+            <classifier>features</classifier>
+            <type>xml</type>
+        </dependency>
+        <dependency>
+            <groupId>org.opendaylight.ietf</groupId>
             <artifactId>odl-ietf-rfc8294-netty</artifactId>
             <classifier>features</classifier>
             <type>xml</type>

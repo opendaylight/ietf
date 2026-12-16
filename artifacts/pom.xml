@@ -566,6 +566,13 @@
                 <version>3.1.0-SNAPSHOT</version>
             </dependency>
 
+            <!-- RFC10035 -->
+            <dependency>
+                <groupId>org.opendaylight.ietf.model</groupId>
+                <artifactId>rfc10035</artifactId>
+                <version>3.1.0-SNAPSHOT</version>
+            </dependency>
+
             <!-- Features -->
             <dependency>
                 <groupId>org.opendaylight.ietf</groupId>
@@ -990,6 +997,13 @@
             <dependency>
                 <groupId>org.opendaylight.ietf</groupId>
                 <artifactId>odl-ietf-model-rfc9648</artifactId>
+                <version>3.1.0-SNAPSHOT</version>
+                <classifier>features</classifier>
+                <type>xml</type>
+            </dependency>
+            <dependency>
+                <groupId>org.opendaylight.ietf</groupId>
+                <artifactId>odl-ietf-model-rfc10035</artifactId>
                 <version>3.1.0-SNAPSHOT</version>
                 <classifier>features</classifier>
                 <type>xml</type>
