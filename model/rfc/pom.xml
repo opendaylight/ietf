@@ -209,5 +209,8 @@
 
         <!-- RFC10035 YANG Library: Addition of the augmented-by List -->
         <module>rfc10035</module>
+
+        <!-- RFC10099 YANG Metadata Annotation for the Immutable Flag -->
+        <module>rfc10099</module>
     </modules>
 </project>
