@@ -613,7 +613,6 @@
                 <version>3.1.1-SNAPSHOT</version>
             </dependency>
 
-
             <!-- RFC10099 -->
             <dependency>
                 <groupId>org.opendaylight.ietf.model</groupId>
