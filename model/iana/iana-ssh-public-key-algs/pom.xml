@@ -20,7 +20,7 @@
     <packaging>bundle</packaging>
 
     <name>${project.artifactId}</name>
-    <description>iana-ssh-public-key-algs@2024-03-16.yang</description>
+    <description>iana-ssh-public-key-algs@2026-09-08.yang</description>
 
     <build>
         <plugins>
