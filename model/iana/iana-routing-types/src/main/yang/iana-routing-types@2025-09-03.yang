@@ -32,6 +32,18 @@ module iana-routing-types {
      This version of this YANG module is part of RFC 8294; see
      the RFC itself for full legal notices.";
 
+   revision 2025-09-03 {
+     description
+       "Modified SAFI value 76.";
+     reference
+       "https://www.iana.org/assignments/yang-parameters/"
+     + "iana-routing-types@2025-09-03.yang";
+  }
+
+   revision 2025-02-18 {
+     description "Modified SAFI value 73.";
+  }
+
    revision 2022-08-19 {
      description "Added SAFI value 85.";
   }
@@ -55,12 +67,12 @@ module iana-routing-types {
    revision 2021-05-26 {
      description "Added ‘OBSOLETE’ to description field for SAFI value 7.";
   }
-
+  
    revision 2021-05-18 {
-     description "Added Address Family Number value 31,
+     description "Added Address Family Number value 31, 
                   SAFI value 9.";
   }
-
+  
    revision 2021-03-23 {
      description "Added SAFI value 78.";
   }
@@ -79,9 +91,9 @@ module iana-routing-types {
    revision 2020-07-02 {
      description "Added SAFI value 76.";
   }
-
+  
    revision 2020-05-12 {
-     description "Added Address Family Number value 16398,
+     description "Added Address Family Number value 16398, 
                   SAFI value 75.";
   }
 
@@ -534,10 +546,10 @@ module iana-routing-types {
           "BGP-LS VPN SAFI.";
       }
 
-      enum sr-te-safi {
+      enum sr-policy-safi {
         value 73;
         description
-          "Segment Routing - Traffic Engineering (SR-TE) SAFI.";
+          "SR Policy SAFI.";
       }
 
       enum sd-wan-capabilities-safi {
@@ -551,11 +563,11 @@ module iana-routing-types {
         description
           "Routing Policy SAFI.";
       }
-
+	  
       enum classful-transport-safi {
         value 76;
         description
-          "Classful-Transport SAFI.";
+          "Classful Transport (CT) SAFI.";
       }
 
       enum tunneled-traffic-flowspec-safi {

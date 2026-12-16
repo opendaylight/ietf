@@ -20,7 +20,7 @@
     <packaging>bundle</packaging>
 
     <name>${project.artifactId}</name>
-    <description>iana-routing-types@2021-10-19</description>
+    <description>iana-routing-types@2025-09-03.yang</description>
 
     <build>
         <plugins>
