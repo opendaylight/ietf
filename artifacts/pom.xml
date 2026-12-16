@@ -580,6 +580,18 @@
                 <version>3.1.1-SNAPSHOT</version>
             </dependency>
 
+            <!-- RFC9984 -->
+            <dependency>
+                <groupId>org.opendaylight.ietf.model</groupId>
+                <artifactId>rfc9984-ietf-udp-client</artifactId>
+                <version>3.1.1-SNAPSHOT</version>
+            </dependency>
+            <dependency>
+                <groupId>org.opendaylight.ietf.model</groupId>
+                <artifactId>rfc9984-ietf-udp-server</artifactId>
+                <version>3.1.1-SNAPSHOT</version>
+            </dependency>
+
             <!-- RFC10016 -->
             <dependency>
                 <groupId>org.opendaylight.ietf.model</groupId>
@@ -1047,6 +1059,13 @@
             <dependency>
                 <groupId>org.opendaylight.ietf</groupId>
                 <artifactId>odl-ietf-model-rfc9922</artifactId>
+                <version>3.1.1-SNAPSHOT</version>
+                <classifier>features</classifier>
+                <type>xml</type>
+            </dependency>
+            <dependency>
+                <groupId>org.opendaylight.ietf</groupId>
+                <artifactId>odl-ietf-model-rfc9984</artifactId>
                 <version>3.1.1-SNAPSHOT</version>
                 <classifier>features</classifier>
                 <type>xml</type>
