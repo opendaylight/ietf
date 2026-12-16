@@ -46,6 +46,24 @@ module iana-if-type {
     "IANA 'ifType definitions' registry.
      <http://www.iana.org/assignments/smi-numbers>";
 
+  revision 2026-10-23 {
+    description
+      "Registered ifType 309.";
+    reference
+      "https://www.iana.org/assignments/yang-parameters/"
+    + "iana-if-type@2026-10-23.yang";
+  }
+
+  revision 2026-03-17 {
+    description
+      "Registered ifTypes 307-308 and added missing identity statements for ifTypes 304-306.";
+  }
+
+  revision 2026-02-24 {
+    description
+      "Registered ifTypes 304-306.";
+  }
+
   revision 2023-01-26 {
     description
       "Fix incorrect quotation for previous 3 revision statements.";
@@ -1847,5 +1865,47 @@ module iana-if-type {
       "Point to Point over LAN interface.";
     reference
       "RFC 9296 - ifStackTable for the Point-to-Point (P2P) Interface over a LAN Type: Definition and Examples";
+  }
+  identity docsCableScte25d1FwdOob {
+    base iana-interface-type;
+    description
+      "Cable SCTE 25-1 OOB Forward Channel.";
+    reference
+      "ANSI/SCTE 25-1 2025";
+  }
+  identity docsCableScte25d1RetOob {
+    base iana-interface-type;
+    description
+      "Cable SCTE 25-1 OOB Return Channel.";
+    reference
+      "ANSI/SCTE 25-1 2025";
+  }
+  identity docsCableScte25d2MacOob {
+    base iana-interface-type;
+    description
+      "Cable SCTE 25-2 OOB MAC.";
+    reference
+      "ANSI/SCTE 25-2 2025";
+  }
+  identity lora {
+    base iana-interface-type;
+    description
+      "LoRa.";
+    reference
+      "SX1276";
+  }
+  identity lorawan {
+    base iana-interface-type;
+    description
+      "LoRaWAN.";
+    reference
+      "TS001-1.0.4 LoRaWAN L2 1.0.4";
+  }
+  identity waysideOsc {
+    base iana-interface-type;
+    description
+      "Wayside Communication over Optical Supervisory Channel.";
+    reference
+      "https://patents.google.com/patent/US20030063345A1/en";
   }
 }
