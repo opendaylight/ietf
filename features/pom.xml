@@ -93,6 +93,7 @@
         <module>odl-ietf-model-rfc9648</module>
         <module>odl-ietf-model-rfc10016</module>
         <module>odl-ietf-model-rfc10035</module>
+        <module>odl-ietf-model-rfc10086</module>
         <module>odl-ietf-model-rfc10099</module>
 
         <!-- Netty integrations -->
