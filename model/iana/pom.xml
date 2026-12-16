@@ -50,5 +50,10 @@
 
         <!-- RFC9645 and updates -->
         <module>iana-tls-cipher-suite-algs</module>
+
+        <!-- RFC9899 and updates -->
+        <module>iana-icmpv4-types</module>
+        <module>iana-icmpv6-types</module>
+        <module>iana-ipv6-ext-types</module>
     </modules>
 </project>
