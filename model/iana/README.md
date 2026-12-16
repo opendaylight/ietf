@@ -13,7 +13,10 @@ Model currently packaged are:
 
 - [iana-crypt-hash.yang](iana-crypt-hash)
 - [iana-hardware.yang](iana-hardware)
+- [iana-icmpv4-types.yang](iana-icmpv4-types)
+- [iana-icmpv6-types.yang](iana-icmpv6-types)
 - [iana-if-type.yang](iana-if-type)
+- [iana-ipv6-ext-types.yang](iana-ipv6-ext-types)
 - [iana-routing-types.yang](iana-routing-types)
 - [iana-ssh-encryption-algs.yang](iana-ssh-encryption-algs)
 - [iana-ssh-key-exchange-algs.yang](iana-ssh-key-exchange-algs)

@@ -207,6 +207,9 @@
         <!-- RFC9922 A Common YANG Data Model for Scheduling -->
         <module>rfc9922</module>
 
+        <!-- RFC9899 Extensions to the YANG Data Model for Access Control Lists -->
+        <module>rfc9899-ietf-acl-enh</module>
+
         <!-- RFC9984 YANG Groupings for UDP Clients and UDP Servers -->
         <module>rfc9984-ietf-udp-client</module>
         <module>rfc9984-ietf-udp-server</module>
