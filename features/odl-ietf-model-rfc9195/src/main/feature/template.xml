@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<features xmlns="http://karaf.apache.org/xmlns/features/v1.6.0" name="odl-ietf-model-rfc9195">
+    <repository>mvn:org.opendaylight.ietf/odl-ietf-model-rfc6243/{{versionAsInProject}}/xml/features</repository>
+    <repository>mvn:org.opendaylight.ietf/odl-ietf-model-rfc8342/{{versionAsInProject}}/xml/features</repository>
+    <repository>mvn:org.opendaylight.ietf/odl-ietf-model-rfc8791/{{versionAsInProject}}/xml/features</repository>
+    <feature name="odl-ietf-model-rfc9195">
+        <feature version="{{semVerRange}}">odl-ietf-model-rfc6243</feature>
+        <feature version="{{semVerRange}}">odl-ietf-model-rfc8342</feature>
+        <feature version="{{semVerRange}}">odl-ietf-model-rfc8791</feature>
+        <bundle>mvn:org.opendaylight.ietf.model/rfc9195/{{versionAsInProject}}</bundle>
+    </feature>
+</features>

@@ -373,6 +373,12 @@
         </dependency>
         <dependency>
             <groupId>org.opendaylight.ietf</groupId>
+            <artifactId>odl-ietf-model-rfc9195</artifactId>
+            <classifier>features</classifier>
+            <type>xml</type>
+        </dependency>
+        <dependency>
+            <groupId>org.opendaylight.ietf</groupId>
             <artifactId>odl-ietf-model-rfc9196-ietf-notification-capabilities</artifactId>
             <classifier>features</classifier>
             <type>xml</type>

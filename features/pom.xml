@@ -82,6 +82,7 @@
         <module>odl-ietf-model-rfc9070</module>
         <module>odl-ietf-model-rfc9144</module>
         <module>odl-ietf-model-rfc9179</module>
+        <module>odl-ietf-model-rfc9195</module>
         <module>odl-ietf-model-rfc9196-ietf-notification-capabilities</module>
         <module>odl-ietf-model-rfc9196-ietf-system-capabilities</module>
         <module>odl-ietf-model-rfc9595</module>
