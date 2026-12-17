@@ -177,6 +177,9 @@
         <module>rfc9196-ietf-system-capabilities</module>
         <module>rfc9196-ietf-notification-capabilities</module>
 
+        <!-- RFC9595 YANG Schema Item iDentifier (YANG SID) -->
+        <module>rfc9595</module>
+
         <!-- RFC9640 YANG Data Types and Groupings for Cryptography -->
         <module>rfc9640</module>
 

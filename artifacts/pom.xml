@@ -469,6 +469,13 @@
                 <version>4.0.0-SNAPSHOT</version>
             </dependency>
 
+            <!-- RFC9595 -->
+            <dependency>
+                <groupId>org.opendaylight.ietf.model</groupId>
+                <artifactId>rfc9595</artifactId>
+                <version>4.0.0-SNAPSHOT</version>
+            </dependency>
+
             <!-- RFC9640 -->
             <dependency>
                 <groupId>org.opendaylight.ietf.model</groupId>
@@ -1002,6 +1009,13 @@
             <dependency>
                 <groupId>org.opendaylight.ietf</groupId>
                 <artifactId>odl-ietf-model-rfc9196-ietf-system-capabilities</artifactId>
+                <version>4.0.0-SNAPSHOT</version>
+                <classifier>features</classifier>
+                <type>xml</type>
+            </dependency>
+            <dependency>
+                <groupId>org.opendaylight.ietf</groupId>
+                <artifactId>odl-ietf-model-rfc9595</artifactId>
                 <version>4.0.0-SNAPSHOT</version>
                 <classifier>features</classifier>
                 <type>xml</type>

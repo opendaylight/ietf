@@ -385,6 +385,12 @@
         </dependency>
         <dependency>
             <groupId>org.opendaylight.ietf</groupId>
+            <artifactId>odl-ietf-model-rfc9595</artifactId>
+            <classifier>features</classifier>
+            <type>xml</type>
+        </dependency>
+        <dependency>
+            <groupId>org.opendaylight.ietf</groupId>
             <artifactId>odl-ietf-model-rfc9640</artifactId>
             <classifier>features</classifier>
             <type>xml</type>
