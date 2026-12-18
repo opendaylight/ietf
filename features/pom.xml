@@ -92,6 +92,7 @@
         <module>odl-ietf-model-rfc9643</module>
         <module>odl-ietf-model-rfc9644</module>
         <module>odl-ietf-model-rfc9645</module>
+        <module>odl-ietf-model-rfc9646</module>
         <module>odl-ietf-model-rfc9648</module>
         <module>odl-ietf-model-rfc9922</module>
         <module>odl-ietf-model-rfc9984</module>

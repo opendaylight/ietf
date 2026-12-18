@@ -204,6 +204,10 @@
         <module>rfc9645-ietf-tls-common</module>
         <module>rfc9645-ietf-tls-server</module>
 
+        <!-- RFC9646 Conveying a CSR in a SZTP Bootstrapping Request -->
+        <module>rfc9646-ietf-sztp-csr</module>
+        <module>rfc9646-ietf-ztp-types</module>
+
         <!-- RFC9648 YANG Data Model for TCP -->
         <module>rfc9648</module>
 
